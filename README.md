@@ -20,3 +20,5 @@ JavaScript
 -Regular game improvements
 ## Objective 
 -Enjoy the gaming experience
+## Platform
+-Web browser
