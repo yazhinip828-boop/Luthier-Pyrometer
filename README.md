@@ -18,3 +18,5 @@ JavaScript
 -Development as a personal project
 ## Updates 
 -Regular game improvements
+## Objective 
+-Enjoy the gaming experience
