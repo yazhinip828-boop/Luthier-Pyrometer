@@ -30,3 +30,5 @@ JavaScript
 -No installation required
 ## Enjoy 
 -Have fun playing!
+## Future Improvements
+-More exciting features
