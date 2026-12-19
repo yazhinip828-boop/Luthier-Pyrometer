@@ -42,3 +42,5 @@ JavaScript
 -Simple and enjoyable gameplay
 ## Design
 -User-friendly game design
+## Accessibility
+-Easy to access and play 
