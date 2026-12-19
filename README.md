@@ -40,3 +40,5 @@ JavaScript
 -Initial game release
 ## Game Experience
 -Simple and enjoyable gameplay
+## Design
+-User-friendly game design
