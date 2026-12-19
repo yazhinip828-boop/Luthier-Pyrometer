@@ -10,3 +10,5 @@ JavaScript
 -2D adventure game 
 ## Game Design
 -Interactive game environment
+## Development 
+-Created using JavaScript
