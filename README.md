@@ -28,3 +28,5 @@ JavaScript
 -Playable on modern browsers
 ## Installation 
 -No installation required
+## Enjoy 
+-Have fun playing!
