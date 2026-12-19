@@ -16,3 +16,5 @@ JavaScript
 -Game development project
 ## Credits
 -Development as a personal project
+## Updates 
+-Regular game improvements
