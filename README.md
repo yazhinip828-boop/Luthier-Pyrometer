@@ -34,3 +34,5 @@ JavaScript
 -More exciting features
 ## Feedback 
 -Suggestions are welcome 
+## Requirements
+-A modern web browser
