@@ -24,3 +24,5 @@ JavaScript
 -Web browser
 ## Version
 -Version 1.0
+## Compatibility
+-Playable on modern browsers
