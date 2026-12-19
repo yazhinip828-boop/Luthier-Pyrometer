@@ -46,3 +46,5 @@ JavaScript
 -Easy to access and play 
 ## Thank You 
 -Thanks for visiting my project!
+## Conclusion 
+-Enjoy exploring the game!
