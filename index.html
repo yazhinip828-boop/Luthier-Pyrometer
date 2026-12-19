@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luthier Pyrometer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="workshop-shell">
+    <header class="top-bar">
+      <div class="title-group">
+        <h1>Luthier Pyrometer</h1>
+        <span class="subtitle">Acoustic Kiln Regulation</span>
+      </div>
+      <div class="level-pills" id="levelPills"></div>
+      <div class="top-actions">
+        <button id="muteBtn" class="btn-secondary" title="Toggle Sound">Sound: On</button>
+        <button id="restartBtn" class="btn-primary" title="Restart Level (R)">Restart (R)</button>
+      </div>
+    </header>
+
+    <main class="canvas-wrap">
+      <canvas id="gameCanvas" width="1024" height="620"></canvas>
+    </main>
+
+    <footer class="controls-bar">
+      <span><strong>Select Zone:</strong> Click zone, <kbd>1</kbd>-<kbd>3</kbd>, or <kbd>Tab</kbd></span>
+      <span><strong>Adjust Fret:</strong> <kbd>←</kbd>/<kbd>→</kbd>, <kbd>A</kbd>/<kbd>D</kbd>, or on-screen slider/buttons</span>
+      <span><strong>Restart:</strong> <kbd>R</kbd></span>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
