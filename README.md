@@ -14,3 +14,5 @@ JavaScript
 -Created using JavaScript
 ## Project Status
 -Game development project
+## Credits
+-Development as a personal project
