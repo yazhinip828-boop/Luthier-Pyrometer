@@ -5,3 +5,4 @@ HTML
 CSS
 JavaScript
 ## Game Features
+-Simple and fun gameplay
