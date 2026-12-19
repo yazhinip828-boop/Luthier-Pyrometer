@@ -22,3 +22,5 @@ JavaScript
 -Enjoy the gaming experience
 ## Platform
 -Web browser
+## Version
+-Version 1.0
