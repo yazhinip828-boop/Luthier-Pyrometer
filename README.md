@@ -6,3 +6,5 @@ CSS
 JavaScript
 ## Game Features
 -Simple and fun gameplay
+## Game Information 
+-2D adventure game 
