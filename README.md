@@ -36,3 +36,5 @@ JavaScript
 -Suggestions are welcome 
 ## Requirements
 -A modern web browser
+## Release 
+-Initial game release
