@@ -8,3 +8,5 @@ JavaScript
 -Simple and fun gameplay
 ## Game Information 
 -2D adventure game 
+## Game Design
+-Interactive game environment
