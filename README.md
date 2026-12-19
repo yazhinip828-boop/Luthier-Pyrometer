@@ -44,3 +44,5 @@ JavaScript
 -User-friendly game design
 ## Accessibility
 -Easy to access and play 
+## Thank You 
+-Thanks for visiting my project!
