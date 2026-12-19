@@ -4,3 +4,4 @@ Technologies Used
 HTML
 CSS
 JavaScript
+## Game Features
