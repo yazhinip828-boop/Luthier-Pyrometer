@@ -32,3 +32,5 @@ JavaScript
 -Have fun playing!
 ## Future Improvements
 -More exciting features
+## Feedback 
+-Suggestions are welcome 
