@@ -12,3 +12,5 @@ JavaScript
 -Interactive game environment
 ## Development 
 -Created using JavaScript
+## Project Status
+-Game development project
