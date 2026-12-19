@@ -26,3 +26,5 @@ JavaScript
 -Version 1.0
 ## Compatibility
 -Playable on modern browsers
+## Installation 
+-No installation required
