@@ -38,3 +38,5 @@ JavaScript
 -A modern web browser
 ## Release 
 -Initial game release
+## Game Experience
+-Simple and enjoyable gameplay
